@@ -65,6 +65,6 @@ modules:
       # Install metadata and launcher files
       - install -D -m744 -t /app/bin/ quakespasm.sh
       - install -D -m755 Misc/QuakeSpasm_512.png /app/share/icons/hicolor/512x512/apps/net.sourceforge.quakespasm.Quakespasm.png
-      - install -D -m755 -t /app/share/metainfo/ Linux/net.sourceforge.quakespasm.Quakespasm.appdata.xml
+      - install -D -m755 -t /app/share/metainfo/ Linux/net.sourceforge.quakespasm.Quakespasm.metainfo.xml
       - desktop-file-edit --set-key=Exec --set-value=quakespasm.sh Linux/net.sourceforge.quakespasm.Quakespasm.desktop
       - install -D -m755 -t /app/share/applications/ Linux/net.sourceforge.quakespasm.Quakespasm.desktop
