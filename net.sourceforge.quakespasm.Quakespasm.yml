@@ -40,11 +40,11 @@ modules:
         url: https://github.com/sezero/quakespasm
         # commenting out until a release has been made that includes the appstream and desktop files
         # tag: quakespasm-0.96.1
-        commit: e8795a79273f2823661727265d0617106e282bea
+        commit: 45ceb518f0f87c7c3bf141e5c6fb8d22d8251f9f
         x-checker-data:
           type: git
           tag-pattern: ^quakespasm-(.*)$
-        tag: quakespasm-0.97.0
+        tag: quakespasm-0.97.1
       - type: script
         dest-filename: quakespasm.sh
         commands:
